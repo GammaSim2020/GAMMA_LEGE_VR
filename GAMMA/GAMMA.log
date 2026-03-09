@@ -1,0 +1,340 @@
+2026-03-09 12:07:14,759 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:14,763 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:14,779 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:14,785 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:14,880 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:21,437 DEBUG Creating GTA object
+2026-03-09 12:07:21,437 INFO Servidor iniciado y esperando conexiones en el puerto 20123
+2026-03-09 12:07:21,440 INFO Loading exercise //nacl0400/INTERREGIONAL/GAMMA/03 ESCENARIOS/DRNA_E/LEGE/Ejercicios/1_1_1_106M_Ejercicio1_LEGE__1_.xlsx
+2026-03-09 12:07:21,795 INFO Loading scenario 
+2026-03-09 12:07:25,391 INFO Creating flights
+2026-03-09 12:07:25,392 DEBUG Loading aircraft
+2026-03-09 12:07:25,428 DEBUG Unable to find exit or ades for RYR49TT
+2026-03-09 12:07:25,461 DEBUG Unable to find exit or ades for TOM4KM
+2026-03-09 12:07:25,496 DEBUG Unable to find exit or ades for TOM96H
+2026-03-09 12:07:25,497 DEBUG No radio callsign for IBR088
+2026-03-09 12:07:25,503 DEBUG Altitud: 1424.0
+2026-03-09 12:07:25,503 DEBUG Autorizado aproximacion: S1, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, THR01, P0, SW, P0, VFRW, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S1
+2026-03-09 12:07:25,578 DEBUG No radio callsign for IGA364
+2026-03-09 12:07:25,605 DEBUG Unable to find exit or ades for IGA364
+2026-03-09 12:07:25,614 DEBUG Altitud: 1424.0
+2026-03-09 12:07:25,614 DEBUG Autorizado aproximacion: S2, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, THR01, P0, SE, P0, VFRE, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S2
+2026-03-09 12:07:25,713 DEBUG Unable to find exit or ades for RYR51PJ
+2026-03-09 12:07:25,720 DEBUG Altitud: 1424.0
+2026-03-09 12:07:25,720 DEBUG Autorizado aproximacion: S3, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, THR01, P0, SE(1038), P0(1038), VFRE, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S3
+2026-03-09 12:07:25,796 DEBUG No radio callsign for N721BS
+2026-03-09 12:07:25,821 DEBUG Unable to find exit or ades for N721BS
+2026-03-09 12:07:25,825 DEBUG Altitud: 4500.0
+2026-03-09 12:07:25,826 DEBUG Autorizado aproximacion: MAMES, BISBA, BGR, P0, P1, P2, BANOL, 115, 116, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, 12A
+2026-03-09 12:07:25,875 DEBUG No radio callsign for XGO3GE
+2026-03-09 12:07:25,880 DEBUG Altitud: 4500.0
+2026-03-09 12:07:25,880 DEBUG Autorizado aproximacion: KANIG, P0, P1, BANOL, 115, 116, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, P1013, P1014, 5
+2026-03-09 12:07:25,913 DEBUG Altitud: 4500.0
+2026-03-09 12:07:25,913 DEBUG Autorizado aproximacion: MAMES, BISBA, BGR(1004), P0(1010), P1(1010), P2(1011), BANOL, 115, 116, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, P1013, P1014, 6
+2026-03-09 12:07:25,967 DEBUG Altitud: 1424.0
+2026-03-09 12:07:25,967 DEBUG Autorizado aproximacion: SE(1043), P0(1043), VFRE, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S5
+2026-03-09 12:07:25,996 DEBUG Altitud: 4500.0
+2026-03-09 12:07:25,996 DEBUG Autorizado aproximacion: KANIG(1000), P0(1002), P1(1003), BANOL, 115, 116, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, P1013, P1014, 8
+2026-03-09 12:07:26,026 DEBUG No radio callsign for VQBLA
+2026-03-09 12:07:26,032 DEBUG Altitud: 4500.0
+2026-03-09 12:07:26,032 DEBUG Autorizado aproximacion: KANIG(1010), P0(1011), P1(1013), BANOL, 115, 116, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, P1008, P1009, P1010, P1011, P1012, P1013, P1014, 8
+2026-03-09 12:07:26,066 DEBUG Altitud: 1424.0
+2026-03-09 12:07:26,066 DEBUG Autorizado aproximacion: SW(1032), P0(1032), VFRW, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S6
+2026-03-09 12:07:26,092 DEBUG No radio callsign for EBV604
+2026-03-09 12:07:26,098 DEBUG Altitud: 1424.0
+2026-03-09 12:07:26,098 DEBUG Autorizado aproximacion: SE(1000), P0(1004), VFRE, 101, 102, 103, 104, 105, 106, _LLZ, P1000, P1001, P1002, P1003, P1004, P1005, P1006, P1007, S7
+2026-03-09 12:07:26,121 DEBUG No radio callsign for FOLLOWME
+2026-03-09 12:07:26,128 DEBUG No radio callsign for BOMBEROS
+2026-03-09 12:07:26,132 INFO Starting GTA
+2026-03-09 12:07:26,132 INFO Restarting connected clients
+2026-03-09 12:07:26,138 INFO Ejercicio listo y esperando conexiones en direccion IP(:puerto) = 10.239.201.7(:20123)
+2026-03-09 12:07:29,848 DEBUG Creating RemoteClient object
+2026-03-09 12:07:29,848 INFO Connecting localhost, port 20123
+2026-03-09 12:07:29,858 DEBUG Sending hello
+2026-03-09 12:07:29,859 INFO Connection established
+2026-03-09 12:07:29,859 INFO Controller Client Number 0 (127.0.0.1:61892) connected
+2026-03-09 12:07:30,364 DEBUG Init message received
+2026-03-09 12:07:30,365 DEBUG Creating UCS object
+2026-03-09 12:07:30,380 DEBUG Failed to read option: sector
+2026-03-09 12:07:30,380 DEBUG Failed to read option: geometry
+2026-03-09 12:07:30,380 DEBUG Failed to read option: orientation
+2026-03-09 12:07:30,380 DEBUG Failed to read option: scale
+2026-03-09 12:07:30,380 DEBUG Failed to read option: select_FALT_varmin
+2026-03-09 12:07:30,380 DEBUG Failed to read option: select_FALT_varmax
+2026-03-09 12:07:30,380 DEBUG Failed to read option: center_y
+2026-03-09 12:07:30,380 DEBUG Failed to read option: center_x
+2026-03-09 12:07:30,380 DEBUG Failed to read option: sector
+2026-03-09 12:07:30,397 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:30,397 DEBUG Failed to read option: GLOBAL
+2026-03-09 12:07:30,397 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:30,397 DEBUG Failed to read option: TRACKS
+2026-03-09 12:07:30,397 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:30,397 DEBUG Failed to read option: MAP
+2026-03-09 12:07:30,398 DEBUG Failed to read option: printer_sound
+2026-03-09 12:07:30,398 DEBUG Failed to read option: LADS
+2026-03-09 12:07:30,400 DEBUG RaFrame.hide
+2026-03-09 12:07:30,434 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.19.AREAS'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'TMALEGE'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'TAXIWAY.STAND'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.01.LINEAS'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'07SIDS01'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'RodaduraLEGE'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'Linea de Costa'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'06STAR01'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'03ROTULOS'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.01.AREAS'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'D.EST.ACTIVAS'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'09AD.ALT.LEGE'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'01MVA'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'REF.VFR'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'02VFR'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'10RNP.01'
+2026-03-09 12:07:30,436 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.19.LINEAS'
+2026-03-09 12:07:30,437 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'08VFR'
+2026-03-09 12:07:30,437 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'05SIDS19'
+2026-03-09 12:07:30,437 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'D.DIN.ACTIVAS'
+2026-03-09 12:07:30,437 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'04STAR19'
+2026-03-09 12:07:30,490 DEBUG RaFrame.hide
+2026-03-09 12:07:30,572 DEBUG Failed to read option: atc_bahia_geometry
+2026-03-09 12:07:30,581 DEBUG Failed to read option: DRONES.19.AREAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: TMALEGE
+2026-03-09 12:07:30,581 DEBUG Failed to read option: TAXIWAY.STAND
+2026-03-09 12:07:30,581 DEBUG Failed to read option: DRONES.01.LINEAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 07SIDS01
+2026-03-09 12:07:30,581 DEBUG Failed to read option: RodaduraLEGE
+2026-03-09 12:07:30,581 DEBUG Failed to read option: Linea de Costa
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 06STAR01
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 03ROTULOS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: DRONES.01.AREAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: D.EST.ACTIVAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 09AD.ALT.LEGE
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 01MVA
+2026-03-09 12:07:30,581 DEBUG Failed to read option: REF.VFR
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 02VFR
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 10RNP.01
+2026-03-09 12:07:30,581 DEBUG Failed to read option: DRONES.19.LINEAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 08VFR
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 05SIDS19
+2026-03-09 12:07:30,581 DEBUG Failed to read option: D.DIN.ACTIVAS
+2026-03-09 12:07:30,581 DEBUG Failed to read option: 04STAR19
+2026-03-09 12:07:30,581 DEBUG Failed to read option: Coor_tabular
+2026-03-09 12:07:30,582 DEBUG Failed to read option: DRONES.19.AREAS
+2026-03-09 12:07:30,582 DEBUG Failed to read option: TMALEGE
+2026-03-09 12:07:30,582 DEBUG Failed to read option: TAXIWAY.STAND
+2026-03-09 12:07:30,582 DEBUG Failed to read option: DRONES.01.LINEAS
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 07SIDS01
+2026-03-09 12:07:30,582 DEBUG Failed to read option: RodaduraLEGE
+2026-03-09 12:07:30,582 DEBUG Failed to read option: Linea de Costa
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 06STAR01
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 03ROTULOS
+2026-03-09 12:07:30,582 DEBUG Failed to read option: DRONES.01.AREAS
+2026-03-09 12:07:30,582 DEBUG Failed to read option: D.EST.ACTIVAS
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 09AD.ALT.LEGE
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 01MVA
+2026-03-09 12:07:30,582 DEBUG Failed to read option: REF.VFR
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 02VFR
+2026-03-09 12:07:30,582 DEBUG Failed to read option: 10RNP.01
+2026-03-09 12:07:30,582 DEBUG Failed to read option: DRONES.19.LINEAS
+2026-03-09 12:07:30,584 DEBUG Failed to read option: 08VFR
+2026-03-09 12:07:30,584 DEBUG Failed to read option: 05SIDS19
+2026-03-09 12:07:30,584 DEBUG Failed to read option: D.DIN.ACTIVAS
+2026-03-09 12:07:30,584 DEBUG Failed to read option: 04STAR19
+2026-03-09 12:07:30,584 DEBUG Failed to read option: Preact_tabular
+2026-03-09 12:07:30,584 DEBUG Failed to read option: Act_tabular
+2026-03-09 12:07:30,584 DEBUG Failed to read option: atc_bahia
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.19.AREAS'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'TMALEGE'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'TAXIWAY.STAND'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.01.LINEAS'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'07SIDS01'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'RodaduraLEGE'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: 'Linea de Costa'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'06STAR01'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'03ROTULOS'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.01.AREAS'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'D.EST.ACTIVAS'
+2026-03-09 12:07:30,585 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'09AD.ALT.LEGE'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'01MVA'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'REF.VFR'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'02VFR'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'10RNP.01'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'DRONES.19.LINEAS'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'08VFR'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'05SIDS19'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'D.DIN.ACTIVAS'
+2026-03-09 12:07:30,586 DEBUG Unable to show/hide localmaps
+Traceback (most recent call last):
+  File "lib\UCS.py", line 1000, in b_show_hide_localmaps
+    self.master.maps[map_name].hide()
+KeyError: u'04STAR19'
+2026-03-09 12:07:58,825 INFO Connection lost to ATC client 0
+2026-03-09 12:07:58,825 DEBUG [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionLost'>: Connection to the other side was lost in a non-clean fashion: Connection lost.
+]
+2026-03-09 12:07:58,825 DEBUG Client.__del__
+2026-03-09 12:07:58,825 INFO Connection to server lost
+2026-03-09 12:07:58,825 DEBUG [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionLost'>: Connection to the other side was lost in a non-clean fashion: Connection lost.
+]
